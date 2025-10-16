@@ -1,0 +1,69 @@
+body{
+    display: grid;
+    justify-content: center;
+    grid-row: auto auto;
+    margin: 100px;
+
+}
+
+.row1{
+    border: 2px solid black;
+
+}
+.input1{
+    border-color: transparent;
+    margin-left: 10px;
+    color: black;
+}
+
+.calendar{
+  
+    background-color: white;
+}
+.calendar:hover{
+    cursor: pointer;
+}
+
+.row2{
+        border: 2px solid black;
+margin-top: 2px;
+
+}
+
+.row1inrow2{
+    display: flex;
+    grid-row: 1;
+    justify-content: center;
+    margin-top: 5px;
+
+}
+
+.row1inrow2::before{
+    content: "<";
+    margin-right: 20px;
+}
+.row1inrow2::after{
+    content: ">";
+    margin-left: 20px;
+}
+
+.row2inrow2{
+    display: grid;
+    grid-template-columns: repeat(7,auto);
+    grid-template-rows: repeat(6,auto);
+margin-top: 10px;
+
+}
+.box{
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+        padding-top: 8px;
+        padding-bottom: 8px;
+
+}
+.months{
+     display: flex;
+    justify-content: center;
+    font-size: 15px;
+}
